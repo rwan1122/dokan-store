@@ -69,11 +69,11 @@ function dispalyProduct (orderProducts,orderId) {
       </div>
 
       <div class="product-actions">
-        <a class="tracking-page-link" href="tracking.html?orderId=${orderId}&productId=${item.productId}">
+        <span class="tracking-page-link">
           <button class="track-package-button button-secondary">
             Track package
           </button>
-        </a>
+        </span>
       </div>
     `
   })
@@ -89,7 +89,6 @@ document.querySelectorAll('.buy-again-button').forEach((btn) => {
 });
 
 document.querySelector('.order-cart-quantity').innerHTML = cart.calculateCartQuantity();
-
 
 
 
