@@ -2,7 +2,7 @@
 
 A storefront built with plain JavaScript: browse products, add them to a cart, pick a delivery option and place an order.
 
-**Live demo:** (link coming soon)
+**Live demo:** https://rwan1122.github.io/dokan-store/
 
 ## About this project
 
